@@ -1,0 +1,86 @@
+.mp1 {
+  font-size: 0.85rem;
+}
+
+.mp1-open-btn {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #111827;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mp1-open-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 40px rgba(245, 190, 0, 0.45);
+}
+
+.mp1-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 60;
+}
+
+.mp1-modal {
+  width: min(380px, 92vw);
+  background: var(--bg);
+  border-radius: 0.9rem;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9);
+  padding: 1rem 1.1rem 0.9rem;
+}
+
+.mp1-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.mp1-header h3 {
+  font-size: 1rem;
+}
+
+.mp1-close {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.mp1-close:hover {
+  color: var(--primary);
+}
+
+.mp1-body {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 0.8rem;
+}
+
+.mp1-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.mp1-btn {
+  padding: 0.35rem 0.8rem;
+  border-radius: 0.55rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  border: none;
+}
+
+.mp1-secondary {
+  background: #111827;
+  color: var(--text);
+}

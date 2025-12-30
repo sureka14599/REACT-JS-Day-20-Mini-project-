@@ -1,0 +1,28 @@
+.mp2 {
+  font-size: 0.85rem;
+}
+
+.mp2-text {
+  color: var(--muted);
+}
+
+.mp2-highlight {
+  color: var(--primary);
+  font-weight: 600;
+  cursor: default;
+  border-bottom: 1px dashed rgba(245, 190, 0, 0.7);
+}
+
+.mp2-tooltip {
+  position: fixed;
+  transform: translateX(-50%) translateY(-100%);
+  padding: 0.35rem 0.65rem;
+  border-radius: 0.45rem;
+  background: #111827;
+  color: var(--text);
+  font-size: 0.78rem;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  white-space: nowrap;
+  z-index: 70;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+}
